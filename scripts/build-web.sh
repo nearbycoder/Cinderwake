@@ -39,6 +39,8 @@ json.dump({"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(), "part
           open(f"{out}/game-files.json", "w"), indent=1)
 PY
 cp web/index.html web/favicon.png web/cinderwake-storage.js web/cinderwake-pad.js web/cinderwake-touch.js "$out/"
+# What a phone needs to install the page as an app.
+cp web/manifest.webmanifest web/icon-*.png web/apple-touch-icon.png "$out/"
 cp "$macroquad_dir/js/mq_js_bundle.js" "$out/"
 cp "$macroquad_dir/LICENSE-MIT" "$out/MACROQUAD-LICENSE-MIT.txt"
 cp LICENSE "$out/LICENSE.txt"
